@@ -1,0 +1,15 @@
+item.whackmod.hammer.name=Молоток
+tile.whackmod.whack_machine.name=Автомат «Ударь крота»
+whackmod.start=§6Игра началась! Бей жителей по голове молотком %s секунд!
+whackmod.end=§aВремя вышло! Твой счёт: %s
+whackmod.hit=§eБонк! Счёт: %s | Осталось: %s с
+whackmod.bonk=§eБонк!
+whackmod.miss=§cМимо! Целься в голову!
+whackmod.busy=§cАвтомат занят!
+whackmod.needhammer=§cВозьми молоток в руку!
+whackmod.result=§aВремя вышло! Очки: %s. Награда: %s изумр.
+whackmod.board.title=УДАРЬ КРОТА
+whackmod.board.score=ОЧКИ %s
+whackmod.board.record=рекорд %s
+whackmod.board.press=ПКМ - играть
+itemGroup.whackmod=Ударь крота

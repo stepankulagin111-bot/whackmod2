@@ -1,0 +1,8 @@
+[{
+  "modid": "whackmod",
+  "name": "Whack a Villager",
+  "description": "Аттракцион: бей молотком жителей по голове!",
+  "version": "1.0",
+  "mcversion": "1.12.2",
+  "authorList": ["You"]
+}]

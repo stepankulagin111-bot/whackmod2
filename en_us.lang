@@ -1,0 +1,15 @@
+item.whackmod.hammer.name=Hammer
+tile.whackmod.whack_machine.name=Whack-a-Villager Machine
+whackmod.start=§6Game on! Whack villagers on the head for %s seconds!
+whackmod.end=§aTime's up! Your score: %s
+whackmod.hit=§eBonk! Score: %s | Left: %s s
+whackmod.bonk=§eBonk!
+whackmod.miss=§cMiss! Aim for the head!
+whackmod.busy=§cMachine is busy!
+whackmod.needhammer=§cHold the hammer!
+whackmod.result=§aTime's up! Score: %s. Reward: %s emeralds
+whackmod.board.title=WHACK-A-MOLE
+whackmod.board.score=SCORE %s
+whackmod.board.record=record %s
+whackmod.board.press=RIGHT CLICK TO PLAY
+itemGroup.whackmod=Whack-a-Villager
